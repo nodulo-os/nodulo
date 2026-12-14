@@ -11,6 +11,7 @@ Este conjunto de guias explica o sistema e as decisões atuais para estudantes, 
 - **Quero configurar pesquisa web privada:** [RAG e pesquisa web configurável](10-rag.md#pesquisa-web-configurável).
 - **Quero conectar um motor de IA:** [Configurar o serviço de inferência](11-inferencia.md).
 - **Quero executar cálculos e criar gráficos no agente:** [Sandbox Python](13-sandbox-python.md).
+- **Quero treinar adaptadores leves e rodar benchmarks:** [Pipeline de treinamento leve](14-pipeline-treinamento-leve.md).
 - **Quero preparar uma publicação comunitária:** [Publicação no GitHub](12-publicacao-github.md).
 - **Quero configurar domínio e backups no Coolify:** [Implantação com Coolify](07-implantacao-coolify.md) e [Backup e restauração](06-dados-e-migracoes.md#backup-e-restauração).
 - **Quero implantar numa universidade:** [Configuração](03-configuracao.md) → [Implantação com Coolify](07-implantacao-coolify.md) → [Limites atuais](01-visao-geral.md#limites-conhecidos-e-proximos-passos).
@@ -30,5 +31,6 @@ Este conjunto de guias explica o sistema e as decisões atuais para estudantes, 
 11. [Configurar o serviço de inferência](11-inferencia.md)
 12. [Preparar publicação no GitHub](12-publicacao-github.md)
 13. [Sandbox Python para cálculos e gráficos](13-sandbox-python.md)
+14. [Pipeline de treinamento leve (`ml-nodulo`)](14-pipeline-treinamento-leve.md)
 
 Os exemplos usam valores ilustrativos. Configure endpoint e identificadores dos modelos por variáveis de ambiente para cada instalação. Não use credenciais de exemplo em produção.

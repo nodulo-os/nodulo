@@ -30,3 +30,13 @@ backups/
 # Local tools and OS files
 .DS_Store
 Thumbs.db
+
+# Python / ML
+**/__pycache__/
+*.py[cod]
+**/.venv/
+**/.pytest_cache/
+**/.ruff_cache/
+**/*.egg-info/
+ml-nodulo/artifacts/
+ml-nodulo/checkpoints/
